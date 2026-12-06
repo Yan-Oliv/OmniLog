@@ -58,6 +58,11 @@
   
   <!-- Manifest -->
   <link rel="manifest" href="manifest.json">
+
+  <!-- Conexões antecipadas: motor gráfico (CDN do Flutter) e API -->
+  <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://api-omnilog.omnyatech.com.br" crossorigin>
+  <link rel="preload" href="/app/3d05913e788c/main.dart.js" as="script">
 </head>
 <body>
   <!-- Splash screen -->
@@ -66,11 +71,14 @@
   </div>
 
   <!-- Scripts na ORDEM CORRETA -->
+  <!-- Cofre cifrado do "Lembrar login" (precisa existir antes do app iniciar) -->
+  <script src="cofre.js?v=3d05913e788c"></script>
+
   <!-- 1. Primeiro o flutter.js (ESSENCIAL) -->
-  <script src="flutter.js"></script>
+  <script src="flutter.js?v=3d05913e788c"></script>
   
   <!-- 2. Depois o flutter_bootstrap.js (seu original que funcionava) -->
-  <script src="flutter_bootstrap.js" async></script>
+  <script src="flutter_bootstrap.js?v=3d05913e788c" async></script>
   
   <!-- Scripts para iOS (só executa se for iOS) -->
   <script>
