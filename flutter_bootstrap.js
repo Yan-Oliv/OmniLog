@@ -36,8 +36,8 @@ if (!window._flutter) {
 _flutter.buildConfig = {"engineRevision":"425cfb54d01a9472b3e81d9e76fd63a4a44cfbcb","builds":[{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.js"},{}]};
 
 _flutter.loader.load({
-  config: { entrypointBaseUrl: "/app/ed769a5441b5/" },
+  config: { entrypointBaseUrl: "/app/bb74958ba1c8/" },
   serviceWorkerSettings: {
-    serviceWorkerVersion: "615097445" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */
+    serviceWorkerVersion: "1395204047" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */
   }
 });
