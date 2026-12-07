@@ -1,0 +1,376 @@
+((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
+$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,B,C={
+cmb(d){return new C.wI(d,null)},
+wI:function wI(d,e){this.c=d
+this.a=e},
+EA:function EA(d,e,f,g){var _=this
+_.a=d
+_.b=e
+_.c=f
+_.d=g},
+aoD:function aoD(d,e,f){this.a=d
+this.b=e
+this.c=f},
+XT:function XT(d,e,f,g,h){var _=this
+_.d=!0
+_.e=!1
+_.f=null
+_.r=d
+_.w=e
+_.x=f
+_.y="producao"
+_.z=g
+_.Q="producao"
+_.as=h
+_.c=_.a=_.at=null},
+bxH:function bxH(d){this.a=d},
+bxI:function bxI(d,e,f){this.a=d
+this.b=e
+this.c=f},
+bxJ:function bxJ(d,e){this.a=d
+this.b=e},
+bxB:function bxB(d,e,f){this.a=d
+this.b=e
+this.c=f},
+bxN:function bxN(d){this.a=d},
+bxO:function bxO(d){this.a=d},
+bxL:function bxL(d){this.a=d},
+bxM:function bxM(d){this.a=d},
+bxP:function bxP(d){this.a=d},
+bxQ:function bxQ(d,e){this.a=d
+this.b=e},
+bxR:function bxR(d){this.a=d},
+bxF:function bxF(d){this.a=d},
+bxG:function bxG(d,e){this.a=d
+this.b=e},
+bxD:function bxD(d,e){this.a=d
+this.b=e},
+bxC:function bxC(d,e,f){this.a=d
+this.b=e
+this.c=f},
+bxE:function bxE(d){this.a=d},
+bxK:function bxK(){},
+xv:function xv(d,e){this.a=d
+this.$ti=e}},F,G,H,D,E,I,K,L,M,N
+J=c[1]
+A=c[0]
+B=c[2]
+C=a.updateHolder(c[3],C)
+F=c[85]
+G=c[87]
+H=c[57]
+D=c[82]
+E=c[81]
+I=c[88]
+K=c[86]
+L=c[48]
+M=c[83]
+N=c[84]
+C.wI.prototype={
+a_(){var w=x.N
+return new C.XT(A.B(w,w),A.a([],x.o),A.a([],x.h),A.bb(w),A.bb(w))}}
+C.EA.prototype={}
+C.aoD.prototype={}
+C.XT.prototype={
+gaiB(){var w="application/json",v=x.N
+return A.D(["Authorization","Bearer "+this.a.c,"Accept",w,"Content-Type",w],v,v)},
+gacz(){var w,v,u,t=this
+if(t.Q===t.y){w=t.as
+v=w.a
+u=t.z
+w=v!==u.a||!w.bej(u)}else w=!0
+return w},
+ai(){this.aG()
+this.Hb()},
+Hb(){var w=0,v=A.n(x.H),u=1,t=[],s=this,r,q,p,o,n,m,l,k,j
+var $async$Hb=A.j(function(d,e){if(d===1){t.push(e)
+w=u}for(;;)switch(w){case 0:s.q(new C.bxH(s))
+u=3
+w=6
+return A.c(A.dv(A.aH(y.b,0,null),s.gaiB()).jX(0,E.lh),$async$Hb)
+case 6:r=e
+if(r.b===403)throw A.i("Somente o administrador pode acessar esta tela.")
+if(r.b!==200){m=r.b
+throw A.i("N\xe3o foi poss\xedvel carregar (c\xf3digo "+m+").")}m=r
+l=x.f
+q=l.a(J.e(l.a(B.O.f7(0,A.b3(A.b2(m.e)).al(0,m.w),null)),"data"))
+p=l.a(J.e(q,"catalogo"))
+o=l.a(J.e(q,"estado"))
+s.q(new C.bxI(s,p,o))
+u=1
+w=5
+break
+case 3:u=2
+j=t.pop()
+n=A.M(j)
+s.q(new C.bxJ(s,n))
+w=5
+break
+case 2:w=1
+break
+case 5:return A.l(null,v)
+case 1:return A.k(t.at(-1),v)}})
+return A.m($async$Hb,v)},
+ajJ(d){var w,v,u,t,s,r,q,p=x.N,o=A.B(p,x.Z)
+for(w=this.w,v=w.length,u=0;u<w.length;w.length===v||(0,A.Q)(w),++u){t=w[u]
+o.n(0,t.a,t)}s=A.bb(p)
+r=A.bb(p)
+q=d
+for(;;){if(!(q!=null&&o.aE(0,q)&&r.G(0,q)))break
+s.S(0,o.h(0,q).d)
+q=o.h(0,q).c}return s},
+ajK(d,e){var w,v,u,t,s,r,q,p=A.f0(this.ajJ(d),x.N)
+for(w=this.x,v=w.length,u=0;u<w.length;w.length===v||(0,A.Q)(w),++u){t=w[u]
+if(e.p(0,t.a))for(s=t.c,r=s.length,q=0;q<s.length;s.length===r||(0,A.Q)(s),++q)p.G(0,s[q])}return p},
+aZM(d,e){var w,v,u,t,s,r,q=x.N,p=A.B(q,x.Z)
+for(w=this.w,v=w.length,u=0;u<w.length;w.length===v||(0,A.Q)(w),++u){t=w[u]
+p.n(0,t.a,t)}w=p.h(0,d)
+s=w==null?null:w.c
+r=A.bb(q)
+for(;;){if(!(s!=null&&r.G(0,s)))break
+if(s===e)return!0
+q=p.h(0,s)
+s=q==null?null:q.c}return!1},
+aIH(d,e){this.q(new C.bxB(this,e,d))},
+BI(){var w=0,v=A.n(x.H),u,t=2,s=[],r=[],q=this,p,o,n,m,l,k,j,i,h,g
+var $async$BI=A.j(function(d,e){if(d===1){s.push(e)
+w=t}for(;;)switch(w){case 0:j=q.ajK(q.y,q.z).bk(q.ajK(q.Q,q.as))
+i=A.x(j).i("fN<1,f>")
+h=A.G(new A.fN(j,new C.bxN(q),i),i.i("r.E"))
+B.d.iw(h)
+w=h.length!==0?3:4
+break
+case 3:j=q.c
+j.toString
+w=5
+return A.c(A.dw(null,null,!0,null,new C.bxO(h),j,null,!0,x.y),$async$BI)
+case 5:if(e!==!0){w=1
+break}case 4:q.q(new C.bxP(q))
+t=7
+j=A.aH(y.b,0,null)
+i=q.gaiB()
+m=q.Q
+l=q.as
+l=A.G(l,A.x(l).c)
+w=10
+return A.c(A.nC(j,B.O.fT(A.D(["pacote",m,"extensoes",l],x.N,x.K),null),i).jX(0,E.lh),$async$BI)
+case 10:p=e
+if(p.b!==200){j=p.b
+throw A.i("N\xe3o foi poss\xedvel salvar (c\xf3digo "+j+").")}j=p
+i=x.f
+o=i.a(J.e(i.a(B.O.f7(0,A.b3(A.b2(j.e)).al(0,j.w),null)),"data"))
+q.q(new C.bxQ(q,o))
+j=q.a.c
+$.az1=null
+w=11
+return A.c(A.c00(j),$async$BI)
+case 11:j=q.c
+if(j==null){r=[1]
+w=8
+break}j.W(x.q).f.bH(D.aHA)
+r.push(9)
+w=8
+break
+case 7:t=6
+g=s.pop()
+n=A.M(g)
+j=q.c
+if(j==null){r=[1]
+w=8
+break}j.W(x.q).f.bH(A.c2(null,null,null,B.bW,null,B.w,null,A.p(J.K(n),null,null,null,null,null,null,null,null,null),null,B.ao,null,null,null,null,null,null,null,null,null,null))
+r.push(9)
+w=8
+break
+case 6:r=[2]
+case 8:t=2
+if(q.c!=null)q.q(new C.bxR(q))
+w=r.pop()
+break
+case 9:case 1:return A.l(u,v)
+case 2:return A.k(s.at(-1),v)}})
+return A.m($async$BI,v)},
+I(d){var w,v,u,t,s=this,r=null,q=A.y(d),p=q.ax,o=p.a===B.v,n=o?B.aF:B.h,m=A.C(M.fE,o?B.h:B.l,r,r),l=x.p
+n=A.cB(A.a([A.bh(r,r,r,m,r,r,s.d||s.e?r:s.gah_(),r,r,r,"Recarregar")],l),n,r,r,0,r,r,r,D.aRi,r)
+if(s.d||s.f!=null)m=r
+else{m=A.aLY(B.l,r,B.a26,r)
+w=s.gacz()&&!s.e?s.gaTy():r
+v=s.e?N.a2b:F.qL
+m=A.mg(!0,new A.a_(D.acO,L.OR(v,r,A.p(s.gacz()?"Salvar altera\xe7\xf5es":"Nenhuma altera\xe7\xe3o",r,r,r,r,r,r,r,r,r),w,m),r),B.aB,!0)}if(s.d)p=B.hA
+else{w=s.f
+if(w!=null)p=A.bx(new A.a_(B.cs,A.W(A.a([D.agT,B.aZ,A.p(w,r,r,r,r,r,r,B.bD,r,r),B.aZ,A.rd(B.de,B.a2S,s.gah_(),r)],l),B.k,B.f,B.S,0,B.n),r),r,r)
+else{w=B.l.ag(0.08)
+v=A.v(12)
+v=A.a([A.A(r,D.aEb,B.j,r,r,new A.H(w,r,A.aO(B.l.ag(0.25),B.q,1),v,r,r,B.m),r,r,r,K.Ho,r,r,r),B.T],l)
+for(w=s.w,u=w.length,t=0;t<w.length;w.length===u||(0,A.Q)(w),++t)B.d.S(v,A.a([s.aMg(w[t],q),B.aZ],l))
+v.push(s.aMf(q))
+v.push(B.aZ)
+w=p.RG
+p=(w==null?p.k2:w).ag(0.4)
+w=A.v(12)
+v.push(A.hV(new A.a_(D.Hp,A.W(A.a([D.aEj,B.jl,s.Q_("Cadastros > Usu\xe1rios"),s.Q_("Cadastros > Filiais"),s.Q_("Gest\xe3o de Acessos")],l),B.y,B.f,B.i,0,B.n),r),r,p,0,r,new A.am(w,B.o)))
+p=s.at
+if(p!=null)B.d.S(v,A.a([B.aZ,A.p("\xdaltima altera\xe7\xe3o: "+s.aTf(p),r,r,r,r,r,q.ok.Q,B.bD,r,r)],l))
+p=A.n2(v,B.E,r,!1)}}return A.cm(n,q.fx,p,m,r,r)},
+aMg(a0,a1){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i=this,h=null,g=a0.a,f=i.Q,e=g===f||i.aZM(f,g),d=a0.c==null
+f=!d
+if(f){w=i.w
+v=A.bVX(new A.av(w,new C.bxF(a0),A.a9(w).i("av<1>")))}else v=h
+w=a0.d
+u=w.length
+t=v!=null
+s=t?i.ajJ(v.a).a:0
+r=A.v(12)
+q=e?B.l:a1.ch
+p=e?1.5:1
+o=a1.D0(B.M)
+n=A.Ai(h,!1,h,h,h,!1,h,h,!f||i.e?h:new C.bxG(i,a0),h,h,h,h,h,!1,e)
+m=A.p(a0.b,h,h,h,h,h,B.d1,h,h,h)
+l=A.a([],x.s)
+if(d)l.push("Pacote m\xednimo, sempre inclu\xeddo")
+l.push(""+(u+s)+" telas")
+f=A.p(B.d.bi(l," \xb7 "),h,h,h,h,h,a1.ok.Q,h,h,h)
+u=A.a([],x.p)
+if(t)u.push(i.ajg("Tudo do "+v.b.toLowerCase()+" +",!0))
+for(t=w.length,k=0;k<w.length;w.length===t||(0,A.Q)(w),++k){j=w[k]
+s=i.r.h(0,j)
+u.push(i.Q_(s==null?j:s))}return A.hV(new A.kY(o,A.tP(u,D.acU,B.y,!1,new C.xv("pacote_"+g,x.O),n,f,D.ad0,m),h),B.d7,h,0,h,new A.am(r,new A.aS(q,p,B.q,-1)))},
+aMf(d){var w,v,u,t,s,r,q=this,p=null,o=A.v(12),n=A.a([D.aOq,B.jl],x.p),m=q.x,l=m.length
+if(l===0)n.push(A.p("A desenvolver",p,p,p,p,p,A.S(p,p,d.cy,p,p,p,p,p,p,p,p,p,B.bO,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p,p))
+else for(w=0;w<m.length;m.length===l||(0,A.Q)(m),++w){v=m[w]
+u=q.as.p(0,v.a)
+t=q.e?p:new C.bxD(q,v)
+s=A.p(v.b,p,p,p,p,p,p,p,p,p)
+r=v.c
+n.push(H.FE(p,B.aB,B.k7,t,p,A.p(new A.a0(r,new C.bxE(q),A.a9(r).i("a0<1,f>")).bi(0,", "),p,p,p,p,p,p,p,p,p),s,u))}return A.hV(new A.a_(D.Hp,A.W(n,B.y,B.f,B.i,0,B.n),p),p,p,0,p,new A.am(o,new A.aS(d.ch,1,B.q,-1)))},
+ajg(d,e){var w=null,v=A.p("\u2022  ",w,w,w,w,w,A.S(w,w,e?B.l:w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,!0,w,w,w,w,w,w,w,w),w,w,w),u=e?B.am:B.aa
+return new A.a_(B.jT,A.N(A.a([v,A.ae(A.p(d,w,w,w,w,w,A.S(w,w,e?B.l:w,w,w,w,w,w,w,w,w,w,w,w,u,w,w,!0,w,w,w,w,w,w,w,w),w,w,w),1)],x.p),B.k,B.f,B.i,0,w),w)},
+Q_(d){return this.ajg(d,!1)},
+aTf(d){var w=A.lf(d),v=w==null?null:w.xb()
+if(v==null)return d
+w=new C.bxK()
+return A.d(w.$1(A.dm(v)))+"/"+A.d(w.$1(A.cd(v)))+"/"+A.c1(v)+" "+A.d(w.$1(A.i3(v)))+":"+A.d(w.$1(A.uE(v)))}}
+C.xv.prototype={}
+var z=a.updateTypes(["ah<~>()","J(EA)"])
+C.bxH.prototype={
+$0(){var w=this.a
+w.d=!0
+w.f=null},
+$S:0}
+C.bxI.prototype={
+$0(){var w,v,u,t,s,r,q,p="modulos",o="extensoes",n=this.a,m=this.b,l=J.R(m),k=x.N
+n.r=A.dJ(x.f.a(l.h(m,p)),k,k)
+w=A.a([],x.o)
+for(r=x.j,q=J.b7(r.a(l.h(m,"pacotes")));q.v();){v=q.gN(q)
+J.dp(w,new C.EA(J.e(v,"chave"),J.e(v,"nome"),J.e(v,"inclui"),A.bA(r.a(J.e(v,p)),!0,k)))}n.w=w
+u=A.a([],x.h)
+for(w=J.b7(r.a(l.h(m,o)));w.v();){t=w.gN(w)
+J.dp(u,new C.aoD(J.e(t,"chave"),J.e(t,"nome"),A.bA(r.a(J.e(t,p)),!0,k)))}n.x=u
+w=this.c
+u=J.R(w)
+n.y=n.Q=A.c4(u.h(w,"pacote"))
+r=A.h1(r.a(u.h(w,o)),k)
+n.z=r
+s=A.f0(r,k)
+n.as=s
+w=u.h(w,"atualizado_em")
+n.at=w==null?null:J.K(w)
+n.d=!1},
+$S:0}
+C.bxJ.prototype={
+$0(){var w=this.a
+w.f=J.K(this.b)
+w.d=!1},
+$S:0}
+C.bxB.prototype={
+$0(){var w=this.a,v=this.c
+if(this.b)w.Q=v.a
+else{v=v.c
+w.Q=v==null?w.Q:v}},
+$S:0}
+C.bxN.prototype={
+$1(d){var w=this.a.r.h(0,d)
+return w==null?d:w},
+$S:45}
+C.bxO.prototype={
+$1(d){var w=null,v=A.p("Estas telas v\xe3o deixar de aparecer para todos os usu\xe1rios:\n\n\u2022 "+B.d.bi(this.a,"\n\u2022 ")+"\n\nOs dados ficam guardados e voltam se o acesso for liberado de novo.",w,w,w,w,w,w,w,w,w)
+return A.dH(A.a([A.cF(B.bo,new C.bxL(d),w),A.p9(D.aPL,new C.bxM(d))],x.p),w,v,w,w,D.aPs)},
+$S:12}
+C.bxL.prototype={
+$0(){A.an(this.a,!1).av(!1)
+return null},
+$S:0}
+C.bxM.prototype={
+$0(){A.an(this.a,!1).av(!0)
+return null},
+$S:0}
+C.bxP.prototype={
+$0(){return this.a.e=!0},
+$S:0}
+C.bxQ.prototype={
+$0(){var w,v,u,t=this.a,s=this.b,r=J.R(s)
+t.y=t.Q=A.c4(r.h(s,"pacote"))
+v=x.N
+u=A.h1(x.j.a(r.h(s,"extensoes")),v)
+t.z=u
+w=A.f0(u,v)
+t.as=w
+s=r.h(s,"atualizado_em")
+t.at=s==null?null:J.K(s)},
+$S:0}
+C.bxR.prototype={
+$0(){return this.a.e=!1},
+$S:0}
+C.bxF.prototype={
+$1(d){return d.a===this.a.c},
+$S:z+1}
+C.bxG.prototype={
+$1(d){return this.a.aIH(this.b,d===!0)},
+$S:36}
+C.bxD.prototype={
+$1(d){var w=this.a
+return w.q(new C.bxC(w,d,this.b))},
+$S:36}
+C.bxC.prototype={
+$0(){var w=this.a.as,v=this.c.a
+return this.b===!0?w.G(0,v):w.K(0,v)},
+$S:0}
+C.bxE.prototype={
+$1(d){var w=this.a.r.h(0,d)
+return w==null?d:w},
+$S:45}
+C.bxK.prototype={
+$1(d){return B.c.ei(B.b.j(d),2,"0")},
+$S:81};(function installTearOffs(){var w=a._instance_0u
+var v
+w(v=C.XT.prototype,"gah_","Hb",0)
+w(v,"gaTy","BI",0)})();(function inheritance(){var w=a.inherit,v=a.inheritMany
+w(C.wI,A.Y)
+v(A.I,[C.EA,C.aoD])
+w(C.XT,A.aa)
+v(A.d9,[C.bxH,C.bxI,C.bxJ,C.bxB,C.bxL,C.bxM,C.bxP,C.bxQ,C.bxR,C.bxC])
+v(A.dg,[C.bxN,C.bxO,C.bxF,C.bxG,C.bxD,C.bxE,C.bxK])
+w(C.xv,A.cH)})()
+A.dF(b.typeUniverse,JSON.parse('{"wI":{"Y":[],"o":[]},"XT":{"aa":["wI"]},"xv":{"cH":["1"],"o3":[],"jh":[],"cH.T":"1"}}'))
+var y={b:"https://api-omnilog.omnyatech.com.br/api/acessos/gestao"}
+var x=(function rtii(){var w=A.X
+return{s:w("w<f>"),p:w("w<o>"),h:w("w<aoD>"),o:w("w<EA>"),j:w("L<@>"),f:w("V<@,@>"),K:w("I"),O:w("xv<f>"),N:w("f"),Z:w("EA"),q:w("fb"),y:w("J"),H:w("~")}})();(function constants(){var w=a.makeConstList
+D.Hp=new A.aB(16,14,16,12)
+D.acO=new A.aB(16,8,16,12)
+D.acU=new A.aB(28,0,16,12)
+D.ad0=new A.aB(4,4,12,4)
+D.agT=new A.bl(B.aw,48,B.bW,null,null)
+D.aOH=new A.a7("As telas fora do pacote e das extens\xf5es marcadas n\xe3o aparecem para ningu\xe9m, inclusive para o administrador. Dentro do pacote, cada perfil continua vendo s\xf3 o que j\xe1 via.",null,null,null,null,null,null,null,null,null,null)
+D.adr=new A.eM(1,B.bZ,D.aOH,null)
+D.asN=w([G.Ja,I.xF,D.adr],x.p)
+D.aEb=new A.lw(B.br,B.f,B.i,B.y,null,B.n,null,0,D.asN,null)
+D.ahd=new A.bl(B.cN,18,null,null,null)
+D.aOv=new A.a7("Exclusivas do administrador",null,B.d1,null,null,null,null,null,null,null,null)
+D.apr=w([D.ahd,B.mI,D.aOv],x.p)
+D.aEj=new A.lw(B.br,B.f,B.i,B.k,null,B.n,null,0,D.apr,null)
+D.aQi=new A.a7("Acessos atualizados.",null,null,null,null,null,null,null,null,null,null)
+D.aHA=new A.fP(D.aQi,B.F,null,null,null,null,null,null,null,null,null,null,null,B.ao,!1,null,null,null,B.w,null)
+D.aOq=new A.a7("Extens\xf5es",null,B.d1,null,null,null,null,null,null,null,null)
+D.aPs=new A.a7("Remover acesso?",null,null,null,null,null,null,null,null,null,null)
+D.aPL=new A.a7("Remover acesso",null,null,null,null,null,null,null,null,null,null)
+D.aRi=new A.a7("Gest\xe3o de Acessos",null,B.b4,null,null,null,null,null,null,null,null)})()};
+(a=>{a["Uw0nkfPCUNXMuUfB7CcFtH+OpKE="]=a.current})($__dart_deferred_initializers__);
