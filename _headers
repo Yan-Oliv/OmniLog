@@ -22,3 +22,8 @@
 # Ícones e imagens do app mudam raramente.
 /icons/*
   Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+# Fontes e assets do Flutter têm nome fixo, mas mudam a cada build (a fonte de ícones é recortada
+# só com os ícones usados). Sempre conferir com o servidor, senão ícones novos somem por horas.
+/assets/*
+  Cache-Control: no-cache
